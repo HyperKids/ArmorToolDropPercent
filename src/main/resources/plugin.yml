@@ -1,0 +1,22 @@
+name: ArmorToolDropPercent
+version: '1.0.0'
+main: gg.iyk.armortooldroppercent.ArmorToolDropPercent
+api-version: '1.21'
+author: iyk
+description: A plugin that protects a percentage of armor and tools on death
+website: https://github.com/iyk/ArmorToolDropPercent
+
+commands:
+  armordrop:
+    description: Main command for ArmorToolDropPercent
+    usage: /armordrop [reload]
+    permission: armordrop.admin
+    aliases: [ad, atdp]
+
+permissions:
+  armordrop.admin:
+    description: Allows access to admin commands
+    default: op
+  armordrop.bypass:
+    description: Bypasses gear protection (all items drop)
+    default: false
