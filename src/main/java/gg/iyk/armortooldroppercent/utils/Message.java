@@ -19,7 +19,7 @@ public class Message {
 
     static {
         DEFAULT_MESSAGES.put("gear-protected", "<color:#00b6f9>Gear></color> You kept <green>{protected_items}</green> after dying.");
-        DEFAULT_MESSAGES.put("no-gear-protected", "<color:#00b6f9>Gear></color> <red>All of your gear gear was dropped on death.</red>");
+        DEFAULT_MESSAGES.put("no-gear-protected", "<color:#00b6f9>Gear></color> <red>All of your gear was dropped on death.</red>");
     }
 
     public static boolean generateMessagesFile(File messageFile) {
